@@ -1,8 +1,8 @@
-# 📚 NoteWise – Your Personal AI Notes Assistant
+# 📚 NoteBot – Your Personal AI Notes Assistant
 
 **Ask questions. Get answers. Learn smarter.**
 
-NoteWise is an AI-powered PDF question-answering application that helps users understand and retrieve information from their study materials. Instead of manually searching through lengthy PDF documents, users can upload their notes and ask questions in natural language.
+NoteBot is an AI-powered PDF question-answering application that helps users understand and retrieve information from their study materials. Instead of manually searching through lengthy PDF documents, users can upload their notes and ask questions in natural language.
 
 The application uses **Retrieval-Augmented Generation (RAG)** to retrieve relevant content from uploaded documents and generate meaningful answers using AI, along with references to the original PDF pages.
 
